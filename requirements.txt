@@ -1,0 +1,5 @@
+# streamlit run ui/app.py
+
+
+    streamlit
+    pandas
